@@ -1,0 +1,4 @@
+2026-07-13 05:45:25,075 - INFO - Attempting to parse configuration file: /home/ubuntu/cisco-ios-parser/data/sample_ios.conf
+2026-07-13 05:45:25,075 - INFO - Extracted hostname: Core-Switch-01
+2026-07-13 05:45:25,076 - INFO - Configuration parsing complete.
+2026-07-13 05:45:25,076 - INFO - Successfully parsed /home/ubuntu/cisco-ios-parser/data/sample_ios.conf and saved to /home/ubuntu/cisco-ios-parser/data/config_output.json

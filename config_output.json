@@ -1,0 +1,49 @@
+{
+    "hostname": "Core-Switch-01",
+    "interfaces": [
+        {
+            "name": "GigabitEthernet0/1",
+            "description": "Uplink to Firewall",
+            "ip_address": "192.168.1.1",
+            "subnet_mask": "255.255.255.252"
+        },
+        {
+            "name": "GigabitEthernet0/2",
+            "description": "User Access Port",
+            "ip_address": "10.0.10.1",
+            "subnet_mask": "255.255.255.0"
+        },
+        {
+            "name": "GigabitEthernet0/3",
+            "description": "Management Port",
+            "ip_address": "172.16.0.1",
+            "subnet_mask": "255.255.255.0"
+        },
+        {
+            "name": "Vlan10",
+            "description": "Marketing VLAN",
+            "ip_address": "10.0.10.254",
+            "subnet_mask": "255.255.255.0"
+        },
+        {
+            "name": "Loopback0",
+            "description": null,
+            "ip_address": "1.1.1.1",
+            "subnet_mask": "255.255.255.255"
+        }
+    ],
+    "vlans": [
+        {
+            "id": "10",
+            "name": "Marketing"
+        },
+        {
+            "id": "20",
+            "name": "Sales"
+        },
+        {
+            "id": "30",
+            "name": "Guest"
+        }
+    ]
+}
